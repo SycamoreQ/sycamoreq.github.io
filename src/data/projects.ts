@@ -12,16 +12,16 @@ export const projects: Project[] = [
     lang: 'OCaml, CUDA',
     url: 'https://github.com/SycamoreQ/tesserae',
     description:
-      'A native OCaml DSL for writing high-performance GPU kernels (GEMM, convolutions, etc.) targeting NVIDIA CUDA via NVRTC. Tesserae lets you express kernels in a typed, functional style, then compiles them to PTX and launches them on the device without leaving the OCaml runtime.',
-    tags: ['systems', 'ocaml', 'compilers', 'gpu'],
+      'A native OCaml DSL for writing high-performance GPU kernels (GEMM, convolutions, etc.) targeting NVIDIA CUDA via NVRTC. Tesserae lets you express kernels in a typed, functional style, then compiles them to PTX and launches them on the device without leaving the OCaml runtime. Currently a benchmarked Blackwell kernel achieves 1.5 TFLOP/s. ',
+    tags: ['ocaml', 'compilers', 'gpu', 'cuda'],
   },
   {
     name: 'axiom',
     lang: 'Rust, C++',
     url: 'https://github.com/SycamoreQ/axiom',
     description:
-      'A high-performance large language model inference engine built in Rust with custom CUDA kernels. Axiom implements the LLaMA and DeepSeek model families with support for grouped-query attention, Mixture-of-Experts with speculative pre-gating, and LoRA adapter hot-swapping. Also consists of a ForkKV disaggregated KV cache that separates shared base prefixes from per-agent residual caches',
-    tags: ['systems', 'rust', 'gpu'],
+      'A high-performance large language model inference engine built in Rust built entirely for Apple Silicon which means that Axiom has a set of MSL kernels along with a custom Metal Allocator and kernel dispatch/runtime. Axiom has hosted and optimized for the LLaMA model families with support for grouped-query attention, Mixture-of-Experts with speculative decoding. A Llama3.2 1B model was hosted and achieved around 40 tok/s which is 75-80% of vLLM-MLX upon benchmarking',
+    tags: ['rust', 'Apple Metal', 'LLM Inference'],
   },
   {
     name: 'cellc',
