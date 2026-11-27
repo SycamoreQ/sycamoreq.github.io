@@ -6,8 +6,6 @@ tags: [QueryEngine, C++]
 draft: false
 ---
 
-# Lattice: A Query Engine in C++ - Part 2
-
 * In the last blog, we looked into the very basic data representation that will be used in Lattice. Now that we have our data, we need to move to the next step of any Query Engine and that is to formalize various data sources as well as look into building the first iteration of a query plan: a `logical plan`.
 
 * Even in the last blog, I attributed the process of creating a Query Engine to building a compiler. For all you compiler folks, this is probably where the Query Engine decides to convert the given data/query into the data representation we created as well as convert it into a tree structure that represents the computation without specifying exactly how to execute it. That is called a `logical-plan`. This is then passed down to other modules that will actually handle where to execute and so on.

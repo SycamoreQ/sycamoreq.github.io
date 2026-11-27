@@ -6,67 +6,53 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <Base>
-  <h1><DailyGreeting />! I am Kausik Muthukumar</h1>
+  <h1 class="slash"><DailyGreeting />! I am Kausik Muthukumar</h1>
 
   <p>
     I am a student, researcher and programmer. I love building and learning about low-level Machine Learning Systems like
-    Inference Systems that run the LLMs today. I like doing compilers stuff which takes me down to the hardware level like GPUs, NPUs, microarchitectural optimizations and custom hardware. I also like to explore new Database technologies and something that particularly interests me is distributed systems and how that integrates in modern software stacks. 
+    Inference Systems that run the LLMs today. I like doing compilers stuff which takes me down to the hardware level like GPUs, NPUs, microarchitectural optimizations and custom hardware. I also like to explore new Database technologies and something that particularly interests me is distributed systems and how that integrates in modern software stacks.
     I also enjoy writing Functional Programming code, mostly in the language <a href="https://ocaml.org">OCaml</a>. I am constantly trying to increase my technical depth in the fields I am interested
     in and hopefully would help others in the process.
-    <br /><br />
+  </p>
 
+  <p>
+    I regularly contribute to open source projects such as <a href="https://vxlang.org" target="_blank" rel="noopener">vxlang</a> which I am a contributor of, tried contributing to <a href="https://github.com/oxcaml/oxcaml" target="_blank" rel="noopener">oxcaml</a>, <a href="https://github.com/NVIDIA/cutlass" target="_blank" rel="noopener">cutlass</a>, <a href="https://github.com/mathiasbourgoin/Sarek" target="_blank" rel="noopener">Sarek</a> and other low level projects.
+  </p>
+
+  
+  <p>
     To see what I am working on currently, head to the <a href={`${base}/projects`}>projects</a> page.
     I also read a lot of things pertaining to my projects and general interests, and write notes about them. You can find those in the <a href={`${base}/notes`}>notes</a> section.
   </p>
 
-  <div class="socials">
+  <div class="link-row">
     <a
       href="https://github.com/SycamoreQ"
-      class="social-link"
       target="_blank"
       rel="noopener"
     >github</a>
 
-    <a href="mailto:you@example.com" class="social-link">email</a>
+    <a href="mailto:kaushik.80405@gmail.com">email</a>
 
     <a
       href="https://www.linkedin.com/in/kaushikmuthu"
-      class="social-link"
       target="_blank"
       rel="noopener"
     >linkedin</a>
 
     <a
       href="https://x.com/KaushikM_alloc"
-      class="social-link"
       target="_blank"
       rel="noopener"
     >x / twitter</a>
   </div>
 
-
-  <hr class="divider" />
-  
-  <div class="now-block">
-    <div class="now-block-label">currently reading</div>
-    <ul class="now-list">
-      <li>
-        <span class="now-item-name">The Art Of Writing Efficient C++</span>
-        — <a href="https://www.google.co.in/books/edition/The_Art_of_Writing_Efficient_Programs/DrqS0gEACAAJ?hl=en" target="_blank" rel="noopener">C++ Concurrency in Action</a>
-      </li>
-      <li>
-        <span class="now-item-name">MLIR</span>
-        — <a href="https://www.cameronfdurbin.com/mlir-reference-manual/chapters/what-is-mlir" target="_blank" rel="noopener">MLIR Reference Manual</a>
-      </li>
-    </ul>
-  </div>
-
-  <div class="now-block">
-    <div class="now-block-label">based in</div>
-    <ul class="now-list">
-      <li>Bangalore, India</li>
-    </ul>
+  <div class="fact-grid">
+    <section>
+      <h2 class="fact-heading">based in</h2>
+      <ul class="fact-list">
+        <li>Bangalore, India</li>
+      </ul>
+    </section>
   </div>
 </Base>
-
-

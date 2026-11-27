@@ -10,6 +10,8 @@ export default defineConfig({
     rehypePlugins: [
       [rehypeKatex, { strict: false }],
     ],
+    shikiConfig: {
+      theme: 'github-dark',
+    },
   },
 });
-

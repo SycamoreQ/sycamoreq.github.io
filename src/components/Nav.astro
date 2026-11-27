@@ -12,7 +12,7 @@ const isNotes    = path.startsWith('/notes');
 <nav>
   <a href={`${base}/`} class="nav-brand">
     <ChipIcon />
-    <span>sycamore<span class="brand-q">Q</span></span>
+    <span>sycamoreQ</span>
   </a>
 
   <div class="nav-links">
@@ -21,11 +21,3 @@ const isNotes    = path.startsWith('/notes');
     <a href={`${base}/notes`}    class="nav-link" aria-current={isNotes    ? 'page' : undefined}>notes</a>
   </div>
 </nav>
-
-<style>
-  .nav-brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-  }
-</style>
